@@ -9,3 +9,4 @@ saida.textContent = "Idade inválida."; return;
 }
 saida.textContent = idade >= 18 ? "Maior de idade" : "Menor de idade";
 });
+
