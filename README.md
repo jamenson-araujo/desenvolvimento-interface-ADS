@@ -2,15 +2,15 @@
 
 Repositório de atividades práticas da disciplina **Desenvolvimento de Interface** do curso de **Análise e Desenvolvimento de Sistemas**.
 
-Os exercícios apresentam a base do desenvolvimento web com HTML, CSS e JavaScript, incluindo estruturação de páginas, estilização, lógica de programação, manipulação do DOM e resposta a eventos do usuário.
+Os exercícios apresentam a base do desenvolvimento web com HTML, CSS e JavaScript, incluindo estruturação de páginas, estilização, lógica de programação, manipulação do DOM e resposta a eventos.
 
 ## 🛠️ Tecnologias
 
 - **HTML5** — estrutura das páginas
 - **CSS3** — apresentação e layout
 - **JavaScript** — lógica, validação e interação
-
-> Os projetos são estáticos e não utilizam frameworks ou dependências externas.
+- **Bootstrap** — framework CSS utilizado em atividades específicas
+- **Vue** — utilizado em uma versão do portfólio
 
 ## 📂 Estrutura do repositório
 
@@ -32,6 +32,16 @@ Os exercícios apresentam a base do desenvolvimento web com HTML, CSS e JavaScri
 │   ├── minhaPrimeiraPagina/      # Primeira página HTML
 │   ├── lab02-calculadora/        # Calculadora de operações
 │   └── aula01-javascript/        # Exercício introdutório
+├── FrameWorkCSS/
+│   ├── index.html                # Calculadora de média
+│   ├── teste-calculadora.jpg
+│   ├── readme.md
+│   ├── Material_Estudante_Unidade_6_CEUB.md
+│   └── Unidade_6_Calculadora_de_Media_Laboratorio.pdf
+├── portfolio/
+│   ├── Portfolio_TI_HTML_CSS_JS.html
+│   ├── Portfolio_TI_Bootstrap_Vue.html
+│   └── Unidade_7_Material_Estudante_Portfolio_TI_CEUB.pdf
 ├── LICENSE
 └── README.md
 ```
@@ -52,6 +62,13 @@ Os exercícios apresentam a base do desenvolvimento web com HTML, CSS e JavaScri
 - Eventos com `addEventListener()`
 - Funções, operações matemáticas e tratamento de divisão por zero
 
+### Framework CSS e portfólio
+
+- Uso de frameworks CSS
+- Bootstrap
+- Componentes Vue em páginas web
+- Construção de portfólios profissionais
+
 ## 🧪 Projetos e exercícios
 
 ### Calculadora com teclado
@@ -68,7 +85,18 @@ Operações disponíveis:
 
 ### Calculadora web
 
-Localizada em [`ProjetosWeb/lab02-calculadora/`](ProjetosWeb/lab02-calculadora/), recebe dois números em campos de formulário e mostra simultaneamente soma, subtração, multiplicação e divisão. A divisão por zero recebe uma mensagem específica.
+Localizada em [`ProjetosWeb/lab02-calculadora/`](ProjetosWeb/lab02-calculadora/), recebe dois números em campos de formulário e mostra simultaneamente soma, subtração, multiplicação e divisão.
+
+### Calculadora de média
+
+Localizada em [`FrameWorkCSS/`](FrameWorkCSS/), esta atividade apresenta uma calculadora de média desenvolvida com HTML e framework CSS.
+
+### Portfólios
+
+A pasta [`portfolio/`](portfolio/) reúne duas versões de um portfólio de Tecnologia da Informação:
+
+- [`Portfolio_TI_HTML_CSS_JS.html`](portfolio/Portfolio_TI_HTML_CSS_JS.html) — desenvolvido com HTML, CSS e JavaScript
+- [`Portfolio_TI_Bootstrap_Vue.html`](portfolio/Portfolio_TI_Bootstrap_Vue.html) — desenvolvido com Bootstrap e Vue
 
 ### Exercícios de condição
 
